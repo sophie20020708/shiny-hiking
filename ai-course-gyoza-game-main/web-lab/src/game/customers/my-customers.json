@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "name": "加班工程師",
+    "intro": "趕完專案才下班的工程師",
+    "budget": 110,
+    "wants": ["玉米鍋貼", "紅茶"],
+    "hates": "豆漿",
+    "days": [1, 2, 3, 4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "玉米的甜，救回我的腦袋。",
+      "hated_on_menu": "有豆漿？那味道我受不了。",
+      "not_on_menu": "沒玉米鍋貼？今晚白加班了。",
+      "sold_out": "又被搶光了，我太晚下班。",
+      "too_expensive": "宵夜不該是這個價吧。"
+    }
+  },
+  {
+    "name": "夜班護理師",
+    "intro": "大夜班前先來填飽肚子",
+    "budget": 60,
+    "wants": ["招牌鍋貼", "豆漿"],
+    "hates": "酸辣湯",
+    "days": [2, 4, 5],
+    "count": 6,
+    "lines": {
+      "bought": "吃飽了，可以撐到天亮。",
+      "hated_on_menu": "酸辣湯味太重，我先走了。",
+      "not_on_menu": "沒有招牌的？那我不吃了。",
+      "sold_out": "招牌賣完了，只好空腹上班。",
+      "too_expensive": "這價錢，我還是吃泡麵吧。"
+    }
+  },
+  {
+    "name": "外送小哥",
+    "intro": "送完最後一單的外送員",
+    "budget": 85,
+    "wants": ["韭菜鍋貼", "酸辣湯"],
+    "hates": null,
+    "days": [1, 3, 5],
+    "count": 10,
+    "lines": {
+      "bought": "韭菜配熱湯，跑單也值得。",
+      "hated_on_menu": "今天就不進去了。",
+      "not_on_menu": "沒韭菜的？我換一家。",
+      "sold_out": "韭菜沒了？跑一晚白跑了。",
+      "too_expensive": "跑十單才吃得起，算了。"
+    }
+  }
+]
