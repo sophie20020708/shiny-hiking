@@ -14,5 +14,20 @@ import { GYOZA_IDS } from '../menu.js';
 //             report.profit      今天的淨利（不含獎金）
 // 回傳：'done'（達成）| 'failed'（沒達成）| 'wip'（施工中）
 export function checkTask(task, report) {
-  return 'wip';
+  let passed;
+  if (task.id === 'zero-waste') {
+    passed = report.wasteTotal === 0;
+  } else if (task.id === 'no-soldout-leave') {
+    passed = !report.visits.some((visit) => visit.outcome === 'sold_out');
+  } else if (task.id === 'gyoza-30') {
+    const gyozaSold = GYOZA_IDS.reduce((sum, id) => sum + (report.sold[id] ?? 0), 0);
+    passed = gyozaSold >= 30;
+  } else if (task.id === 'stars-4') {
+    passed = report.starsAfter >= 4;
+  } else if (task.id === 'profit-800') {
+    passed = report.profit >= 800;
+  } else {
+    return 'wip';
+  }
+  return passed ? 'done' : 'failed';
 }
