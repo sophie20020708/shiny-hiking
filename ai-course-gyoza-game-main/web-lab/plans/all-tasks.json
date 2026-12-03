@@ -1,0 +1,11 @@
+{
+  "name": "五天任務全達成（零報廢、不賣完）",
+  "pack": "official",
+  "days": [
+    { "items": [ { "name": "招牌鍋貼", "qty": 22, "price": 60 }, { "name": "玉米鍋貼", "qty": 7, "price": 80 }, { "name": "酸辣湯", "qty": 7, "price": 45 }, { "name": "紅茶", "qty": 19, "price": 35 } ], "promoCost": 200 },
+    { "items": [ { "name": "招牌鍋貼", "qty": 21, "price": 60 }, { "name": "玉米鍋貼", "qty": 13, "price": 80 }, { "name": "酸辣湯", "qty": 21, "price": 45 }, { "name": "紅茶", "qty": 19, "price": 35 } ], "promoCost": 200 },
+    { "items": [ { "name": "招牌鍋貼", "qty": 42, "price": 90 }, { "name": "玉米鍋貼", "qty": 11, "price": 100 }, { "name": "酸辣湯", "qty": 11, "price": 45 }, { "name": "豆漿", "qty": 15, "price": 35 } ], "promoCost": 500 },
+    { "items": [ { "name": "招牌鍋貼", "qty": 27, "price": 60 }, { "name": "玉米鍋貼", "qty": 16, "price": 80 }, { "name": "酸辣湯", "qty": 9, "price": 45 }, { "name": "紅茶", "qty": 24, "price": 35 } ], "promoCost": 200 },
+    { "items": [ { "name": "招牌鍋貼", "qty": 16, "price": 90 }, { "name": "玉米鍋貼", "qty": 21, "price": 100 }, { "name": "酸辣湯", "qty": 21, "price": 45 }, { "name": "豆漿", "qty": 20, "price": 35 } ], "promoCost": 0 }
+  ]
+}
